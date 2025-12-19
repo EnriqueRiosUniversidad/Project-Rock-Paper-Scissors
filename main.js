@@ -75,3 +75,5 @@ function playgame() {
     console.log("gano la maquina |||");
   }
 }
+
+playgame();
