@@ -71,7 +71,7 @@ function playgame() {
 
   if (humanScore > computerScore) {
     console.log("gano la persona |||");
-  } else {
+  } else if (computerScore > humanScore) {
     console.log("gano la maquina |||");
   }
 }
